@@ -1,0 +1,20 @@
+# 1장 기본 패키지
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+psycopg2-binary>=2.9
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-dotenv
+joblib
+ipykernel
+
+# 2장 추가 패키지
+statsmodels>=0.14         # ARIMA, 시계열 분석
+prophet>=1.1              # Facebook Prophet
+tensorflow>=2.13          # LSTM 딥러닝
+pmdarima>=2.0             # auto_arima
+keras-tuner>=1.4          # 하이퍼파라미터 튜닝
+scipy>=1.11               # KS 검정 등 통계

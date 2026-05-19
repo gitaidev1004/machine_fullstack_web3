@@ -1,0 +1,46 @@
+# .gitignore
+# 3장 CNN 기반 이미지 분류 시스템
+
+# ── 환경 변수 (민감 정보)
+.env
+
+# ── 가상환경
+.venv/
+venv/
+env/
+
+# ── Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── 저장된 모델 (용량 큼 — Git LFS 또는 별도 저장소 권장)
+model/saved/*.h5
+model/saved/*.keras
+model/saved/cnn_model/
+
+# ── 업로드된 이미지 (임시 파일)
+uploads/
+
+# ── 원본 데이터 (버전관리 제외)
+data/raw/
+
+# ── 노트북 출력 이미지
+notebooks/*.png
+
+# ── Jupyter 체크포인트
+.ipynb_checkpoints/
+
+# ── IDE 설정
+.vscode/
+.idea/
+
+# ── macOS
+.DS_Store
+
+# ── 테스트 캐시
+.pytest_cache/
+.coverage
+htmlcov/

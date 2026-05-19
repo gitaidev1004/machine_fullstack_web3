@@ -1,0 +1,5 @@
+# 학습된 모델 파일이 이 디렉토리에 저장됩니다.
+# .gitignore에 의해 .pth, .joblib 파일은 버전 관리에서 제외됩니다.
+# 모델 학습 후 생성되는 파일:
+#   dqn_cartpole.pth      - CartPole DQN 모델 (model/dqn_train.py)
+#   dqn_recommend.pth     - 추천 DQN 모델 (model/offline_rl_trainer.py)

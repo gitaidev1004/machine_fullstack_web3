@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+model/saved/*.pth
+model/saved/*.joblib
+data/raw/*.csv
+data/processed/*.csv
+notebooks/*.png

@@ -1,0 +1,3 @@
+# 원시 데이터 파일이 이 디렉토리에 저장됩니다.
+# data/generate_click_log.py 실행 후 생성:
+#   click_log.csv   - 사용자 클릭 로그 샘플 데이터

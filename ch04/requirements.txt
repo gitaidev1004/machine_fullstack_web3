@@ -1,0 +1,23 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+psycopg2-binary>=2.9
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-dotenv>=1.0
+joblib>=1.3
+
+# NLP / Transformers
+transformers>=4.40
+torch>=2.2
+datasets>=2.19
+accelerate>=0.29
+sentencepiece>=0.2
+
+# 한국어 NLP
+konlpy>=0.6
+
+# 유틸
+requests>=2.31
